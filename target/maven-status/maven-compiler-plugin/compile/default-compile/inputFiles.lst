@@ -1,0 +1,15 @@
+C:\Users\aguia\Desktop\Activation\src\main\java\com\asset\activation\ActivationApplication.java
+C:\Users\aguia\Desktop\Activation\src\main\java\com\asset\activation\controller\ActivationController.java
+C:\Users\aguia\Desktop\Activation\src\main\java\com\asset\activation\data\AssetEntity.java
+C:\Users\aguia\Desktop\Activation\src\main\java\com\asset\activation\data\AssetExceptionEnum.java
+C:\Users\aguia\Desktop\Activation\src\main\java\com\asset\activation\data\AssetRepository.java
+C:\Users\aguia\Desktop\Activation\src\main\java\com\asset\activation\data\assetType.java
+C:\Users\aguia\Desktop\Activation\src\main\java\com\asset\activation\data\AvailabilityEntity.java
+C:\Users\aguia\Desktop\Activation\src\main\java\com\asset\activation\DTO\AssetDTO.java
+C:\Users\aguia\Desktop\Activation\src\main\java\com\asset\activation\DTO\AssetMapper.java
+C:\Users\aguia\Desktop\Activation\src\main\java\com\asset\activation\exception\AssetException.java
+C:\Users\aguia\Desktop\Activation\src\main\java\com\asset\activation\exception\PropertyException.java
+C:\Users\aguia\Desktop\Activation\src\main\java\com\asset\activation\form\ActivationRequest.java
+C:\Users\aguia\Desktop\Activation\src\main\java\com\asset\activation\service\AssetSelectionService.java
+C:\Users\aguia\Desktop\Activation\src\main\java\com\asset\activation\service\SelectAssetComplex.java
+C:\Users\aguia\Desktop\Activation\src\main\java\com\asset\activation\service\SelectAssetSimple.java
